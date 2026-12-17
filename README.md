@@ -1,78 +1,22 @@
-<h1 align="center">Hi 👋, I'm Gaurav Kumar</h1>
+# Gaurav Kumar · Software QA Engineer
 
-<h3 align="center">
-Aspiring Data Analyst | Turning Raw Data into Insights 📊
-</h3>
+I test AI publishing and customer communication tools at **CV Infotech** in Gurugram. I follow user journeys across the browser, APIs and connected services, then write regression tests for the boundaries where things can go wrong.
 
----
+[Portfolio and interactive demo](https://grv110.github.io/portfolio/) · [QA resume](https://github.com/grv110/qa-automation-portfolio/blob/main/Resume.md) · [LinkedIn](https://www.linkedin.com/in/gauravkumarqa/)
 
-## 👨‍💼 Professional Summary
+![Python](https://img.shields.io/badge/Python-154B70?style=flat&logo=python&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-14644B) ![SQL](https://img.shields.io/badge/SQL-244555) ![Postman](https://img.shields.io/badge/Postman-A83D1A?logo=postman&logoColor=white) [![QA checks](https://github.com/grv110/qa-automation-portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/grv110/qa-automation-portfolio/actions)
 
-I am a detail-oriented aspiring Data Analyst with a completed Bachelor's degree in Technology and a strong interest in data analysis, data visualization, and business intelligence. I combine academic knowledge with practical experience in Python, SQL, Power BI, and Excel to transform raw data into meaningful insights and support data-driven decision making.
+## Explore my QA work
 
----
+| Example | What I check |
+| --- | --- |
+| [Checkout automation](https://github.com/grv110/qa-automation-portfolio/blob/main/test_checkout.py) | Can a shopper correct an email and submit an order only once? |
+| [REST API tests](https://github.com/grv110/qa-automation-portfolio/blob/main/test_orders.py) | Does a rejected request leave a record behind? |
+| [Chatbot evaluation and SQL](https://github.com/grv110/qa-automation-portfolio/blob/main/test_quality.py) | Can a check detect an unsupported refund promise? Does a duplicate order roll back a batch? |
+| [Shipping demo](https://grv110.github.io/portfolio/#demo) | What changes when the basket reaches exactly ₹1,000? |
 
-## 🎯 Core Competencies
+My public examples use synthetic data. In my day job I test WordPress publishing on UltimaWriter.ai and chat, voice, email and CRM workflows on UltimaBot.ai.
 
-• **📊 Data Analysis & Visualization:** Creating interactive dashboards and extracting insights using Power BI, Excel, and Python
+## Data analytics
 
-• **🗄 Database Management:** Writing SQL queries, managing data, and working with relational databases
-
-• **📈 Statistical & Analytical Thinking:** Analyzing trends, patterns, and business metrics from datasets
-
-• **💼 Business Intelligence:** Building dashboards and reports for better business understanding
-
----
-
-## 🌟 What I Bring to the Table
-
-• **📊 Analytical Mindset:** Breaking down problems and identifying meaningful insights from data
-
-• **🔍 Attention to Detail:** Performing data cleaning, preprocessing, and validation carefully
-
-• **💡 Problem Solving:** Using data-driven approaches to solve business problems
-
-• **🤝 Team Collaboration:** Comfortable working in teams and presenting project findings
-
----
-
-## 🎓 Education
-
-Bachelor's of Technology
-
-Focus Areas:
-
-• Data Analytics
-
-• Database Management
-
-• SQL
-
-• Statistics
-
----
-
-## 📈 Current Focus
-
-• 📚 Improving Python and SQL skills for Data Analysis
-
-• 📊 Building interactive Power BI dashboards
-
-• 🗄 Learning advanced database concepts
-
-• 📉 Exploring Machine Learning fundamentals
-
----
-
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=grv110&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=grv110&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=grv110&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
----
-[![](https://visitcount.itsvg.in/api?id=grv110&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+I also work with SQL, Pandas and Power BI. [Customer behavior analysis](https://github.com/grv110/Customer_Behavior_Analysis) and [Ola dashboard](https://github.com/grv110/Ola-Dashboard) are examples of that work.
